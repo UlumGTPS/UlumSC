@@ -1,2 +1,0 @@
-# UlumSC
-Sc prem Growlauncher 
